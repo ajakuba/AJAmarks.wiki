@@ -1,6 +1,6 @@
-1. Tasks: 
+1.      Tasks: 
 
 * .gitigonre file
-* Dependencies:
+2.      Dependencies:
     - spring-data-jpa -> (JpaRepository.class)
 * Nice features
