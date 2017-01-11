@@ -3,8 +3,8 @@ Welcome to the AJAmarks wiki!
 
 
 #1 day 11.01.2017
-Tasks:
-1. Account on [github](https://github.com/ajakuba/AJAmarks), create repository
+Tasks:1. 
+* Account on [github](https://github.com/ajakuba/AJAmarks), create repository
 2. .gitigonre
 3. Installing new version of Intellij IDEA, configure
 4. First task was to established database and first few class that show that projetc works - some data save in database
