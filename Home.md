@@ -1,7 +1,7 @@
 Welcome to the AJAmarks wiki!
 
-#1 day `11.01.2017`
-Tasks:1. 
+#1 day [11.01.2017](1 day)
+##Tasks:1. 
 * Account on [github](https://github.com/ajakuba/AJAmarks), create repository
 * .gitigonre
 * Installing new version of Intellij IDEA, configure
