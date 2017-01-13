@@ -4,6 +4,8 @@ Welcome to the AJAmarks wiki!
 
 #2 day [12.01.2017](2 day)
 
+#3 day [13.01.2017](3 day)
+
 
 
 
