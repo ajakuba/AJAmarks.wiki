@@ -6,7 +6,7 @@ Welcome to the AJAmarks wiki!
 
 #3 day [13.01.2017](3 day)
 
-#4 day [13.01.2017, 37 integration test for showdataservice](4 day)
+#4 day [17.01.2017, 37 integration test for showdataservice](4 day)
 
 
 
