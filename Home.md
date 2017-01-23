@@ -6,9 +6,11 @@ Welcome to the AJAmarks wiki!
 
 #3 day [13.01.2017](3 day)
 
-#4 day [17.01.2017, 37 integration test for Showdata-service](4 day)
+#4 day [17.01.2017, 37 integration test for Showdata package service](4 day)
 
-#5 day [23.01.2017,  Statistic-service + 14 integration tests](5 day)
+#5 day [23.01.2017,  Statistic package service + 14 integration tests](5 day)
+
+#6 day [24.01.2017,  Classroom service + 20 unit tests](6 day)
 
 
 
