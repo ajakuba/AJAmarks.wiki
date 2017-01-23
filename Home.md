@@ -8,6 +8,8 @@ Welcome to the AJAmarks wiki!
 
 #4 day [17.01.2017, 37 integration test for showdataservice](4 day)
 
+#5 day [23.01.2017,  Statistic service + 14 integration tests](5 day)
+
 
 
 
