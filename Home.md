@@ -12,6 +12,8 @@ Welcome to the AJAmarks wiki!
 
 ###6 day [24.01.2017,  Classroom service + 20 unit tests](6 day)
 
+###7 day [24.01.2017,  Statistic, Mark, Student service 62 unit tests](7 day)
+
 
 
 
