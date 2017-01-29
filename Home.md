@@ -14,6 +14,8 @@ Welcome to the AJAmarks wiki!
 
 ###7 day [25.01.2017,  Statistic, Mark, Student service 62 unit tests](7 day)
 
+###8 day [28.01.2017,  SLF4j/logback, conf. POM to run sep. unit/integr. tests](8 day)
+
 
 
 
