@@ -16,7 +16,7 @@ Welcome to the AJAmarks wiki!
 
 ###8 day [28.01.2017,  SLF4j/logback, conf. POM to run sep. unit/integr. tests](8 day)
 
-###9 day [30.01.2017,  Spring MVC, Thirst Controller - MarkController](9 day)
+###9 day [30.01.2017,  Spring MVC, First Controller - MarkController](9 day)
 
 
 
