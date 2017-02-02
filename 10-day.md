@@ -6,6 +6,8 @@
     - http://localhost:8080/ajamarks/swagger-ui.html
  
 * JSP page - AdmissionForm.jsp, AdmissionSuccess.jsp - which allowes input/ create new Student and see the issue
+    - using StudentJSPController (not rest controller)
+    - It was done experimentally just for sample of learning
 
 ##Dependencies:
 * springfox-swagger-ui, springfox-swagger2 - must be the same version!!, 
