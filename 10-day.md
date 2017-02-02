@@ -1,7 +1,7 @@
 ##Tasks: 
 * Implementing Swagger
     - Using two dependencies + EnableSwagger2 on SwaggerConfiguration.Class
-    - SwaggerConfiguratin.class - must be in the same package/module/clasloader as WebAppConfig.class
+    - SwaggerConfiguratin.class - must be in the same package/module/clasloader as WebAppConfig.class and our controllers
     - http://localhost:8080/ajamarks/v2/api-docs
     - http://localhost:8080/ajamarks/swagger-ui.html
  
@@ -11,7 +11,6 @@
 
 ##Dependencies:
 * springfox-swagger-ui, springfox-swagger2 - must be the same version!!, 
-* 
 
 ##Nice features
 * Swagger isn't it?
