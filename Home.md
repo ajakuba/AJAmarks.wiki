@@ -19,7 +19,7 @@ Welcome to the AJAmarks wiki!
 ###9 day [30.01.2017,  Spring MVC, First Controller - MarkController](9 day)
 ###10 day [01.02.2017,  StudentController, Swagger, experimental jsp page)](10 day)
 ###11 day [02.02.2017,  ClassroomController](11 day)
-###12 day [03.02.2017,  Unit tests for Mark/Student/Classroom controllers ](12 day)
+###12 day [03.02.2017,  64 Unit tests for Mark/Student/Classroom controllers ](12 day)
 
 
 
