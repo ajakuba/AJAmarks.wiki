@@ -21,6 +21,7 @@ Welcome to the AJAmarks wiki!
 ###11 day [02.02.2017,  ClassroomController](11 day)
 ###12 day [03.02.2017,  64 Unit tests for Mark/Student/Classroom controllers ](12 day)
 ###13 day [06.02.2017,  Subject controller + Integration Rest Test ](13 day)
+###14 day [07.02.2017,  Integration Rest Test for MarkController.class + some configuration with properties.file ](14 day)
 
 
 
